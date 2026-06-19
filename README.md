@@ -1,0 +1,2 @@
+# DonateShop
+DonateShopPlugin
